@@ -1,6 +1,6 @@
 pkgname=github-cli
-pkgver=2.78.0
-pkgrel=1
+pkgver=2.81.0
+pkgrel=2
 pkgdesc="The GitHub CLI"
 arch=('x86_64')
 url="https://github.com/cli/cli"
@@ -11,7 +11,7 @@ depends=(
 )
 makedepends=('go')
 source=(https://github.com/cli/cli/archive/v${pkgver}/cli-${pkgver}.tar.gz)
-sha256sums=(9eeb969222a92bdad47dded2527649cd467a6e2321643cc30e1f12d00490befe)
+sha256sums=(11550fd0e06043f29d03fd973dd67cb77b2fee462a76084e0812c2099c6689dc)
 
 prepare() {
     cd cli-${pkgver}
